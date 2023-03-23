@@ -3,8 +3,6 @@
 Welcome to the Compliant IaC using AWS CDK for RDS Aurora MySQL, Next.js Amplify CI/CD Stacks, and Optional Pinpoint Project Wiki page. This page is designed to provide an overview of the project, its goals and objectives, its target audience, and assumptions and prerequisites.
 
 
-* Getting Started
-
 ## Project Description
 This project is an Infrastructure-as-Code (IaC) solution for deploying a scalable and compliant web application on Amazon Web Services (AWS). It uses the AWS Cloud Development Kit (CDK) to provision AWS resources, including RDS Aurora MySQL, Next.js web application, and AWS Amplify for CI/CD pipelines. The project is designed to pass SOC 2, GDPR, and HIPAA controls by leveraging AWS Configs and CloudWatch monitoring and alerts. An optional Pinpoint project can be added to provide user engagement features.
 
@@ -25,4 +23,8 @@ This project assumes that you have the following:
 
 * An AWS account with sufficient permissions to create and manage AWS resources is required.
 * A basic understanding of AWS services, the AWS CDK, and web development concepts is required.
-* Basic knowledge of SOC 2, GDPR, and HIPAA compliance is required.
+* Basic SOC 2, GDPR, and HIPAA compliance knowledge are required.
+
+## Table Of Contents
+### [Getting Started](https://github.com/andrewwint/cdk-compliant-aurora-nextjs/wiki/Getting-Started)
+
