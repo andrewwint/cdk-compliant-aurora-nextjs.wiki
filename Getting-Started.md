@@ -21,4 +21,6 @@
 
 10. **Key Compliance Resouces**: Finally, you can configure the necessary AWS Config and CloudWatch monitoring and alerts for SOC 2, GDPR, and HIPAA compliance. You can read more about this in the respective [official AWS documentation](https://aws.amazon.com/compliance/soc-faqs/), [official AWS documentation](https://aws.amazon.com/compliance/hipaa-compliance/), and [official AWS documentation](https://aws.amazon.com/compliance/gdpr-center/).
 
+11. Here you can find the steps on how to deploy stacks to multiple accounts using CDK pipelines: https://github.com/andrewwint/cdk-compliant-aurora-nextjs/blob/main/src/lib/pipeline/README.md
+
 With these steps, you should now have a compliant infrastructure in place on AWS for your Next.js app.
