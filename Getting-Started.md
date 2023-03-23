@@ -12,7 +12,7 @@
 4. **Getting Started with AWS CDK**: Once you have set up your AWS account and are familiar with the AWS Organizations and Accounts structure, you can deploy the infrastructure using AWS CDK. You can read more about AWS CDK in the [official AWS documentation](https://docs.aws.amazon.com/cdk/latest/guide/home.html).
 
 
-5. **Guide to Setting AWS CDK Environments**: To set up your AWS CDK development environment, follow the steps in this [blog post](https://towardsthecloud.com/getting-started-with-aws-cdk-developer-guide/) by Danny Steenman.
+5. **Guide to Setting AWS CDK Environments**: To set up your AWS CDK development environment, follow the steps in this [blog post](https://towardsthecloud.com/install-aws-cdk) by Danny Steenman.
 
 6. **AWS Resources Used in this Project**: Next, you'll need to set up the necessary AWS resources, such as the RDS Aurora MySQL database and the Next.js app. You can follow the steps in the respective [official AWS documentation](https://aws.amazon.com/documentation/rds/) and [official Next.js documentation](https://nextjs.org/docs/getting-started).
 
