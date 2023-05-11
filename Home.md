@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the Compliant IaC using AWS CDK for RDS Aurora MySQL, Next.js Amplify CI/CD Stacks, and Optional Pinpoint Project Wiki page. This page is designed to provide an overview of the project, its goals and objectives, its target audience, and assumptions and prerequisites.
+Welcome to the Compliant IaC using AWS CDK for RDS Aurora MySQL, ECS, Fargate, Next.js, and Pinpoint Project Wiki page. This page is designed to provide an overview of the project, its goals and objectives, its target audience, and assumptions and prerequisites.
 
 
 ## Project Description
